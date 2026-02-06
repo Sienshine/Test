@@ -1,0 +1,8 @@
+
+{
+  "name": "CCS Store Architect",
+  "description": "An AI-powered e-commerce design tool that generates professional webshop layouts, product lines, and branding using Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
